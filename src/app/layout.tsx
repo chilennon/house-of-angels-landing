@@ -15,7 +15,11 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "House Of Angels | Preparatory Children School",
   description: "Excellence For Beginners. A premier co-educational day school built on global standards in Lagos, Nigeria.",
+  icons: {
+    icon: "/favicon.png",
+  },
 };
+
 
 export default function RootLayout({
   children,
