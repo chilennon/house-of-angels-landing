@@ -10,7 +10,7 @@ export const metadata = {
   title: "House Of Angels | Best Preparatory & Primary School in Jakande Estate, Lagos",
   description: "Established in 2015, House of Angels provides exceptional early childhood education and a strong moral upbringing for children in Jakande Estate, Isolo, Lagos.",
   verification: {
-    google: "googleb314760f3c12ffde", // Extracts the core token from your filename
+    google: "uF4E35Cc_vH7qiVZ-bjYWNFsfmPBMV2HtOK_5JKRlL0", // Paste the new token here
   },
 };
 
