@@ -42,23 +42,29 @@ export default function MobileNavbar() {
       {/* Dropdown Menu Panel */}
       {isOpen && (
         <div className="bg-white border-b border-slate-200 shadow-xl px-6 py-6 flex flex-col space-y-4 font-medium text-slate-700 animate-in fade-in slide-in-from-top-5 duration-200">
-          <Link 
-            href="#" 
-            onClick={() => setIsOpen(false)} 
+          <Link
+            href="/#"
+            onClick={() => setIsOpen(false)}
             className="py-2 border-b border-slate-50 hover:text-indigo-600"
           >
             Home
           </Link>
-          <Link 
-            href="#about" 
-            onClick={() => setIsOpen(false)} 
+          <Link
+            href="/#about"
+            onClick={() => setIsOpen(false)}
             className="py-2 border-b border-slate-50 hover:text-indigo-600"
           >
             About Us
           </Link>
-          <Link 
-            href="#contact" 
-            onClick={() => setIsOpen(false)} 
+          <Link
+            href="/faq"
+            className="text-sm font-medium text-slate-600 hover:text-indigo-600 transition-colors"
+          >
+            FAQs
+          </Link>
+          <Link
+            href="/#contact"
+            onClick={() => setIsOpen(false)}
             className="py-3 text-center rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-semibold shadow-md shadow-indigo-100 transition-all"
           >
             Contact Us

@@ -5,6 +5,17 @@ import Image from "next/image";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
 
+// 🚀 ADD THIS METADATA OBJECT HERE FOR SEO AND GOOGLE VERIFICATION
+export const metadata = {
+  title: "House Of Angels | Best Preparatory & Primary School in Jakande Estate, Lagos",
+  description: "Established in 2015, House of Angels provides exceptional early childhood education and a strong moral upbringing for children in Jakande Estate, Isolo, Lagos.",
+  verification: {
+    google: "googleb314760f3c12ffde", // Extracts the core token from your filename
+  },
+};
+
+
+
 export default function Home() {
   const whatsappLink = `https://wa.me/2348033848328?text=Hello%20House%20Of%20Angels,%20I%20got%20your%20contact%20through%20your%20website%20and%20I%20want%20to%20make%20some%20inquiries`;
 
@@ -77,6 +88,8 @@ export default function Home() {
           </div>
         </section>
 
+
+
         {/* 4. THE DEEP HISTORY AND STORY */}
         <section className="bg-white p-8 md:p-12 rounded-3xl shadow-sm border border-slate-100 space-y-8">
           <div className="space-y-4">
@@ -94,6 +107,7 @@ export default function Home() {
             </p>
           </div>
         </section>
+
 
         {/* 5. LEADERSHIP PROFILES (MOM & MD) */}
         <section className="space-y-6">
