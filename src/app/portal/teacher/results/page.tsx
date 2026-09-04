@@ -552,7 +552,7 @@ export default function ResultsPage({
       ["STUDENT ID:", studentId || "—"],
       ["CLASS:", className || "—"],
     ];
-    const R = [
+    const R: [string, string | number][] = [
       ["TERM AVG SCORE:", termAvg.toFixed(1) + " %"],
       ["FINAL GRADE:", finalGrade],
       ["FINAL AVG SCORE:", finalAvg.toFixed(1) + " %"],
