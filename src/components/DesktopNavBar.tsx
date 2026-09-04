@@ -39,6 +39,12 @@ export default function DesktopNavBar() {
           FAQs
         </Link>
         <Link
+          href="/portal"
+          className="text-sm font-medium text-slate-600 hover:text-indigo-600 transition-colors"
+        >
+          Portal
+        </Link>
+        <Link
           href="/#contact"
           className="px-4 py-2 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white font-medium shadow-sm shadow-indigo-100 transition-all"
         >

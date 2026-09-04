@@ -63,6 +63,12 @@ export default function MobileNavbar() {
             FAQs
           </Link>
           <Link
+            href="/portal"
+            className="text-sm font-medium text-slate-600 hover:text-indigo-600 transition-colors"
+          >
+            Portal
+          </Link>
+          <Link
             href="/#contact"
             onClick={() => setIsOpen(false)}
             className="py-3 text-center rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-semibold shadow-md shadow-indigo-100 transition-all"
