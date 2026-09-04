@@ -1,4 +1,4 @@
-export type UserRole = "admin" | "teacher";
+export type UserRole = "admin" | "teacher" | "parent";
 
 export interface User {
   id: string;
@@ -23,7 +23,10 @@ export interface Student {
   name: string;
   regNo: string;
   currentClassId: string | null;
-  createdAt?: string; // Helpful for sorting large lists (e.g., newest first)
+  age?: string;          // Added: student's age
+  gender?: string;       // Added: student's sex/gender (e.g., "Male", "Female")
+  assessment?: any;      // Added: JSON object holding assessment details
+  createdAt?: string;
 }
 
 // Data Transfer Objects (DTOs) for form submissions
@@ -38,12 +41,14 @@ export interface CreateClassInput {
 export interface RegisterStudentInput {
   name: string;
   regNo: string;
-  currentClassId?: string | null; // Optional: Assign to class during registration
+  currentClassId?: string | null;
+  age?: string;         // Added
+  gender?: string;      // Added
 }
 
 export interface StudentQueryParams {
-  search?: string;       // Filter by name or regNo
-  classId?: string;      // Optional filter by class
-  page?: number;         // Pagination for long lists
-  limit?: number;        // Items per page
+  search?: string;
+  classId?: string;
+  page?: number;
+  limit?: number;
 }
