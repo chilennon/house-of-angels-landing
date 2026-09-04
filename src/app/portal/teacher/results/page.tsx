@@ -1223,8 +1223,7 @@ export default function ResultsPage({
                   const ex = s.exam !== "" ? parseFloat(s.exam) : null;
                   const tt =
                     ca !== null || ex !== null ? (ca || 0) + (ex || 0) : null;
-                  const { g } =
-                    tt !== null ? grade(tt) : { g: "—", remark: "—" };
+                  const { g } = tt !== null ? grade(tt) : { g: "—" };
                   const gradeClass =
                     g === "A"
                       ? "gA"
